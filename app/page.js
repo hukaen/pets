@@ -19,7 +19,7 @@ export default async function Home({ searchParams }) {
             </Link>
           ))}
         </div>
-        <h1 className="text-slate-400">{pets.length} amitan</h1>
+        <h1 className="text-slate-400">{pets.length} амьтан</h1>
         <div className="grid grid-cols-3 w-[800px] gap-4">
           {pets.map((pet) => (
             <div className="p-5 bg-white rounded-xl drop-shadow-sm flex flex-col items-center">
